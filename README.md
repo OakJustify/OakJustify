@@ -3,14 +3,13 @@
   README profile — OakJustify
   Tema: Jane Doe · Zenless Zone Zero
 
-  Struktur file:
-    assets/header.svg            -> poster utama (dibuat scripts/header.py)
-    assets/chess.svg             -> catur kontribusi (dibuat scripts/chess_contrib.py)
-    profile-3d-contrib/*.svg     -> 3D contribution (dibuat .github/workflows/visuals.yml)
-    snake-output branch          -> animasi ular (.github/workflows/snake.yml)
+  Sengaja dibuat ringkas: poster, intro, fokus, proyek, chess.
+    assets/header.svg       -> poster utama (scripts/header.py)
+    assets/chess.svg        -> papan kontribusi (scripts/chess_contrib.py)
+    assets/jane-icon.webp   -> ikon footer
 
-  Semua gambar lokal memakai path relatif (./assets/...) supaya tidak
-  bergantung pada hotlink pihak ketiga.
+  Aset lain (typing.svg, footer-frame.svg, profile-3d-contrib/, metrics)
+  tetap ada di repo dan diperbarui workflow, tapi tidak di-embed di sini.
   ============================================================
 -->
 
@@ -18,207 +17,49 @@
   <img src="./assets/header.svg?v=3" alt="OakJustify — Computer Science, Low-Level, GameDev" width="100%">
 </p>
 
-<p align="center">
-  <img src="./assets/typing.svg?v=5" alt="Computer Science Enthusiast · Low-Level C++ Programming · Vibe Coding with AI · Building Games from Scratch" width="100%">
-</p>
+## About
 
-<p align="center">
-  <a href="https://github.com/OakJustify?tab=followers">
-    <img src="https://img.shields.io/github/followers/OakJustify?style=for-the-badge&logo=github&label=FOLLOWERS&color=ffd23f&backgroundColor=0d0d16&logoColor=e4324b" alt="followers">
-  </a>
-  <img src="https://img.shields.io/badge/Agent-1142-e4324b?style=for-the-badge&labelColor=0d0d16&logo=github&logoColor=ffd23f" alt="agent">
-  <img src="https://img.shields.io/badge/Rank-6%E2%98%85%20Physical-ff5c8a?style=for-the-badge&labelColor=0d0d16" alt="rank">
-  <img src="https://img.shields.io/badge/GitHub-Since%202026-a81f3c?style=for-the-badge&labelColor=0d0d16&logo=github&logoColor=ffd23f" alt="since 2026">
-</p>
+Learning computer science in public — mostly through **low-level C++**,
+**game development from scratch**, and the occasional web experiment. I often
+draft with AI (vibe coding), then review and rebuild the code myself, because
+understanding it is the point.
 
-<br>
+**Toolbox:** C++ · C# · Python · JavaScript · GDScript · Godot · Git
 
----
+## Focus
 
-## ⚡ FOCUS AREAS
+- **Computer Science** — algorithms, data structures, systems
+- **Low-level C++** — learning in public
+- **GameDev** — building from scratch, with computer graphics as the next stop
 
-<table>
-  <tr>
-    <td width="62%" valign="top">
-      <h3>Computer Science · Low-Level · GameDev</h3>
-      <p>Three things I keep coming back to: the fundamentals of
-      <b>Computer Science</b>, <b>low-level</b> programming in <b>C++</b>, and
-      <b>GameDev</b> — ideally building games from scratch, without leaning on
-      an engine.</p>
-      <p>Most of my days go into fundamentals: algorithms, data structures,
-      systems, and eventually computer graphics. A lot of the code gets drafted
-      with AI (<i>vibe coding</i>), then I review it and work through it again
-      on my own — because the learning process is the point, not the output.</p>
-      <p>
-        <img src="https://img.shields.io/badge/STATUS-Learning%20in%20public-ff5c8a?style=flat-square&labelColor=0d0d16&color=0d0d16" alt="status">
-        <img src="https://img.shields.io/badge/FOCUS-C%2B%2B_%E2%80%A2_Low_Level-ffd23f?style=flat-square&labelColor=0d0d16&color=0d0d16" alt="focus">
-        <img src="https://img.shields.io/badge/TRACK-CS_%E2%80%A2_Low_Level_%E2%80%A2_GameDev-ff4d6d?style=flat-square&labelColor=0d0d16&color=0d0d16" alt="track">
-      </p>
-      <p>
-        <a href="https://github.com/OakJustify/LEARN_CPP"><img src="https://img.shields.io/badge/Journey-C%2B%2B_Learning-ff5c8a?style=for-the-badge&labelColor=0d0d16&logo=github" alt="C++ learning"></a>
-        <a href="https://github.com/OakJustify/LEARN_CG"><img src="https://img.shields.io/badge/Track-Computer_Graphics-4782c4?style=for-the-badge&labelColor=0d0d16&logo=github" alt="computer graphics"></a>
-      </p>
-    </td>
-    <td width="38%" align="center" valign="middle">
-      <img src="./assets/jane-portrait.webp?v=2" alt="Jane Doe" width="270">
-      <br>
-      <sub><i>“Lady, mind if I take a look?”</i></sub>
-    </td>
-  </tr>
-</table>
+## Selected work
 
-<br>
+- [**LEARN_CPP**](https://github.com/OakJustify/LEARN_CPP) — C++ learning journey
+- [**LEARN_CG**](https://github.com/OakJustify/LEARN_CG) — computer graphics track
+- [**LEARN_GODOT**](https://github.com/OakJustify/LEARN_GODOT) — Godot & GDScript experiments
+- [**CPP-Projects**](https://github.com/OakJustify/CPP-Projects) — C++ practice projects
 
----
-
-## ♟️ CONTRIBUTION CHESS
+## Contribution chess
 
 <p align="center">
   <a href="https://oakjustify.github.io/OakJustify/chess/">
-    <img src="./assets/chess.svg?v=2" alt="Contribution chess board — click to play" width="440">
+    <img src="./assets/chess.svg?v=2" alt="Contribution chess board — click to play" width="420">
   </a>
-</p>
-
-<p align="center">
-  <a href="https://oakjustify.github.io/OakJustify/chess/">
-    <img src="https://img.shields.io/badge/%E2%99%A9%20PLAY%20AGAINST%20THE%20ENGINE-ff5c8a?style=for-the-badge&labelColor=0d0d16&logo=github&logoColor=ffd23f" alt="Play chess">
-  </a>
-</p>
-
-<p align="center">
-  <sub>
-    The last 64 days mapped onto an 8×8 board — every square is one day, and the
-    piece type shows how heavy that day was. Generated by
-    <code>scripts/chess_contrib.py</code>.
-    <br>Click the board to play it for real.
-  </sub>
-</p>
-
-<br>
-
----
-## 🧰 TECH STACK
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,cs,python,js,html,css,godot,git,jupyter&theme=dark" alt="tech stack">
-</p>
-
-<table>
-  <tr>
-    <th align="left" width="180">Core &amp; CS</th>
-    <td>C++ · Algorithms · Data Structures · OOP · Systems Basics</td>
-  </tr>
-  <tr>
-    <th align="left">GameDev</th>
-    <td>C++ · Game Design · Godot · GDScript · Computer Graphics</td>
-  </tr>
-  <tr>
-    <th align="left">Web</th>
-    <td>HTML · CSS · JavaScript · Shell</td>
-  </tr>
-  <tr>
-    <th align="left">Also learning</th>
-    <td>C# · Python · Jupyter Notebook</td>
-  </tr>
-  <tr>
-    <th align="left">Tools</th>
-    <td>Git · GitHub Actions</td>
-  </tr>
-</table>
-
-<br>
-
----
-## 🏙️ CONTRIBUTION CITY — 3D
-
-<p align="center">
-  <img src="./profile-3d-contrib/jane-night.svg?v=3" alt="3D contribution graph" width="100%">
-</p>
-
-<p align="center">
-  <sub>
-    Idle animation and all — each day breathes, busier days bob higher, and the
-    motion travels along the timeline.
-  </sub>
-</p>
-
-<br>
-
----
-## 📦 SELECTED REPOS
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/OakJustify/LEARN_CPP">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=OakJustify&repo=LEARN_CPP&show_owner=true&hide_border=true&bg_color=0d0d16&border_color=e4324b&icon_color=ffd23f&text_color=e9e9f5&title_color=ffd23f" alt="LEARN_CPP">
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/OakJustify/LEARN_CG">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=OakJustify&repo=LEARN_CG&show_owner=true&hide_border=true&bg_color=0d0d16&border_color=e4324b&icon_color=ffd23f&text_color=e9e9f5&title_color=ffd23f" alt="LEARN_CG">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <a href="https://github.com/OakJustify/LEARN_GODOT">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=OakJustify&repo=LEARN_GODOT&show_owner=true&hide_border=true&bg_color=0d0d16&border_color=e4324b&icon_color=ffd23f&text_color=e9e9f5&title_color=ffd23f" alt="LEARN_GODOT">
-      </a>
-    </td>
-    <td valign="top">
-      <a href="https://github.com/OakJustify/CPP-Projects">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=OakJustify&repo=CPP-Projects&show_owner=true&hide_border=true&bg_color=0d0d16&border_color=e4324b&icon_color=ffd23f&text_color=e9e9f5&title_color=ffd23f" alt="CPP-Projects">
-      </a>
-    </td>
-  </tr>
-</table>
-
-<br>
-
----
-
-<!-- Ganti setiap href="#" dengan link akun kamu. -->
-## 📡 SIGNAL
-<p align="center">
-  <a href="#"><img src="https://img.shields.io/badge/GitHub-OakJustify-e4324b?style=for-the-badge&logo=github&logoColor=ffd23f" alt="github"></a>
-  <a href="#"><img src="https://img.shields.io/badge/Discord-ff5c8a?style=for-the-badge&logo=discord&logoColor=ffffff" alt="discord"></a>
-  <a href="#"><img src="https://img.shields.io/badge/Twitch-9146ff?style=for-the-badge&logo=twitch&logoColor=ffffff" alt="twitch"></a>
-  <a href="#"><img src="https://img.shields.io/badge/YouTube-ff0000?style=for-the-badge&logo=youtube&logoColor=ffffff" alt="youtube"></a>
-  <a href="#"><img src="https://img.shields.io/badge/Instagram-e4405f?style=for-the-badge&logo=instagram&logoColor=ffffff" alt="instagram"></a>
-  <a href="#"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=ffffff" alt="linkedin"></a>
-  <a href="#"><img src="https://img.shields.io/badge/Email-d14836?style=for-the-badge&logo=gmail&logoColor=ffffff" alt="email"></a>
-</p>
-
-<br>
-
----
-
-<div align="center">
-
-  <a href="https://giphy.com/gifs/zzz-jane-doe-zenlesszonezero-z1cQsP01hYb4DrK9Rz">
-    <img
-      src="./assets/footer-frame.svg?v=4"
-      alt="Jane Doe — Railway Transportation, playing inside an agent terminal bezel"
-      width="100%">
-  </a>
-
   <br>
   <sub>
-    <a href="https://giphy.com/gifs/zzz-jane-doe-zenlesszonezero-z1cQsP01hYb4DrK9Rz">via GIPHY</a>
+    My last 64 days as a chessboard — one square per day, piece type shows how heavy the day was.<br>
+    <a href="https://oakjustify.github.io/OakJustify/chess/">Play against the engine →</a>
   </sub>
+</p>
 
+<div align="center">
+  <br>
+  <img src="./assets/jane-icon.webp?v=2" alt="" width="40">
+  <br>
+  <i>“Sorry, milady's busy right now.”</i>
   <br><br>
-
-  <img src="./assets/jane-icon.webp?v=2" alt="" width="52">
-
-  <h3>“Sorry, milady's busy right now.”</h3>
-
   <sub>
-    Built with <b>♥</b> by <a href="https://github.com/OakJustify">OakJustify</a><br>
-    Artwork © <a href="https://zenless.hoyoverse.com">COGNOSPHERE</a> ·
-    <a href="https://zenless-zone-zero.fandom.com/wiki/Jane_Doe">Zenless Zone Zero</a><br>
-    <i>Fan project — not officially affiliated with HoYoverse.</i>
+    Jane Doe · Zenless Zone Zero — fan project, not affiliated with HoYoverse.<br>
+    Artwork © <a href="https://zenless.hoyoverse.com">COGNOSPHERE</a>
   </sub>
-
 </div>
