@@ -46,7 +46,7 @@ W, H = 1080, 664
 BODY = (8, 8, 1064, 648)  # x, y, w, h
 BODY_R = 28
 
-# the full 51.5s clip is optimised to 2.05:1 and embedded at a README-friendly size
+# the short HD clip is cropped to 2.05:1 and displayed scaled to fit
 SCREEN = (60, 86, 960, 468)
 SCREEN_R = 12
 

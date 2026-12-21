@@ -5,7 +5,7 @@
 
   Semua panel visual memakai bahasa desain yang sama (gelap, border,
   aksen merah-emas, label monospace):
-    assets/footer-frame.svg  -> videtron + klip Jane Doe full duration di paling atas (scripts/footer_frame.py)
+    assets/footer-frame.svg  -> videtron + klip HD Jane Doe di paling atas (scripts/footer_frame.py)
     assets/header.svg        -> poster utama (scripts/header.py)
     assets/about.svg         -> panel About (scripts/cards.py)
     assets/work-*.svg        -> judul + kartu Selected work (scripts/cards.py)
@@ -16,7 +16,7 @@
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=K8GwFd3rSSU">
-    <img src="./assets/footer-frame.svg?v=7" alt="Jane Doe — Agent Combat Intel full clip playing inside an agent terminal bezel" width="100%">
+    <img src="./assets/footer-frame.svg?v=8" alt="Jane Doe — HD Agent Combat Intel clip playing inside an agent terminal bezel" width="100%">
   </a>
   <br>
   <sub><a href="https://www.youtube.com/watch?v=K8GwFd3rSSU">Agent Combat Intel: Jane — Zenless Zone Zero</a></sub>
