@@ -5,14 +5,22 @@
 
   Semua panel visual memakai bahasa desain yang sama (gelap, border,
   aksen merah-emas, label monospace):
+    assets/footer-frame.svg  -> videtron + klip Jane Doe full duration di paling atas (scripts/footer_frame.py)
     assets/header.svg        -> poster utama (scripts/header.py)
     assets/about.svg         -> panel About (scripts/cards.py)
     assets/work-*.svg        -> judul + kartu Selected work (scripts/cards.py)
     assets/chess.svg         -> papan kontribusi (scripts/chess_contrib.py)
-    assets/footer-frame.svg  -> bezel videtron + GIF Jane Doe (scripts/footer_frame.py)
     assets/jane-icon.webp    -> ikon About + footer
   ============================================================
 -->
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=K8GwFd3rSSU">
+    <img src="./assets/footer-frame.svg?v=7" alt="Jane Doe — Agent Combat Intel full clip playing inside an agent terminal bezel" width="100%">
+  </a>
+  <br>
+  <sub><a href="https://www.youtube.com/watch?v=K8GwFd3rSSU">Agent Combat Intel: Jane — Zenless Zone Zero</a></sub>
+</p>
 
 <p align="center">
   <img src="./assets/header.svg?v=4" alt="OakJustify — Jane Doe themed profile banner" width="100%">
@@ -66,12 +74,6 @@
 
 <div align="center">
   <br>
-  <a href="https://giphy.com/gifs/zzz-jane-doe-zenlesszonezero-z1cQsP01hYb4DrK9Rz">
-    <img src="./assets/footer-frame.svg?v=6" alt="Jane Doe — Agent Combat Intel clip playing inside an agent terminal bezel" width="100%">
-  </a>
-  <br>
-  <sub><a href="https://www.youtube.com/watch?v=K8GwFd3rSSU">Agent Combat Intel: Jane — Zenless Zone Zero</a></sub>
-  <br><br>
   <img src="./assets/jane-icon.webp?v=2" alt="" width="40">
   <br>
   <i>“Sorry, milady's busy right now.”</i>
