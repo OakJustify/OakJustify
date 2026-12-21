@@ -45,7 +45,7 @@ def build() -> str:
     a(
         f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
         f'width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" '
-        f'aria-label="OakJustify - Junior Developer, Zenless Zone Zero themed profile">'
+        f'aria-label="OakJustify - Jane Doe themed profile">'
     )
     a(
         "<defs>"
@@ -109,10 +109,6 @@ def build() -> str:
         f'<text x="112" y="70" font-family="{MONO}" font-size="15" letter-spacing="4" '
         f'fill="{PINK}">P R O X Y  //  N E W  E R I D U</text>'
     )
-    a(
-        f'<text x="112" y="96" font-family="{MONO}" font-size="12" letter-spacing="2" '
-        f'fill="{MUTED}">COMPUTER SCIENCE  ·  LOW-LEVEL  ·  GAMEDEV</text>'
-    )
 
     # name
     a(
@@ -130,26 +126,7 @@ def build() -> str:
         f'letter-spacing="1" fill="{GOLD}">FIRST, SOLVE THE PROBLEM. THEN, WRITE THE CODE.</text>'
     )
 
-    # quick stat chips -- languages and tools only, nothing that is a field of study
-    chips = ["C++", "C#", "Python", "JavaScript", "GDScript", "HTML", "Godot"]
-    cx = 36
-    for label in chips:
-        w = 26 + len(label) * 10
-        a(
-            f'<rect x="{cx}" y="316" width="{w}" height="32" rx="6" fill="{BG}" '
-            f'fill-opacity="0.72" stroke="{RED}" stroke-width="1.5"/>'
-        )
-        a(
-            f'<text x="{cx + w / 2}" y="337" text-anchor="middle" font-family="{MONO}" '
-            f'font-size="13" fill="{INK}">{label}</text>'
-        )
-        cx += w + 10
-
     # footer strip
-    a(
-        f'<text x="36" y="{H - 74}" font-family="{MONO}" font-size="13" letter-spacing="1" '
-        f'fill="{MUTED}">learning in public  ·  vibe coding with AI  ·  building games from scratch</text>'
-    )
     a(
         f'<text x="{W - 36}" y="{H - 74}" text-anchor="end" font-family="{MONO}" '
         f'font-size="13" letter-spacing="3" fill="{GOLD}">AGENT 1142 · 6★ PHYSICAL</text>'
