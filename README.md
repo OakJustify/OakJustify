@@ -9,6 +9,7 @@
     assets/about.svg         -> panel About (scripts/cards.py)
     assets/work-*.svg        -> judul + kartu Selected work (scripts/cards.py)
     assets/chess.svg         -> papan kontribusi (scripts/chess_contrib.py)
+    assets/footer-frame.svg  -> bezel videtron + GIF Jane Doe (scripts/footer_frame.py)
     assets/jane-icon.webp    -> ikon About + footer
   ============================================================
 -->
@@ -65,6 +66,12 @@
 
 <div align="center">
   <br>
+  <a href="https://giphy.com/gifs/zzz-jane-doe-zenlesszonezero-z1cQsP01hYb4DrK9Rz">
+    <img src="./assets/footer-frame.svg?v=5" alt="Jane Doe — Railway Transportation, playing inside an agent terminal bezel" width="100%">
+  </a>
+  <br>
+  <sub><a href="https://giphy.com/gifs/zzz-jane-doe-zenlesszonezero-z1cQsP01hYb4DrK9Rz">via GIPHY</a></sub>
+  <br><br>
   <img src="./assets/jane-icon.webp?v=2" alt="" width="40">
   <br>
   <i>“Sorry, milady's busy right now.”</i>
