@@ -8,19 +8,28 @@ Aset gambar Jane Doe berasal dari
 | --- | --- | --- |
 | `jane-banner.webp` | *Potential Vision — Jane Doe* (2100×1080) | di-embed ke `header.svg` oleh `scripts/header.py` |
 | `jane-icon.webp` | *Agent Jane Doe Icon* (283×307) | `header.svg`, `about.svg`, dan footer README |
-| `jane-railway.webp` | *Railway Transportation* (480×234, WebP animasi) | di-embed ke `footer-frame.svg` |
+| `jane-videtron.webp` | *Agent Combat Intel: Jane — Zenless Zone Zero* (1200×585, 24 fps, WebP animasi) | di-embed ke `footer-frame.svg` |
 | `header.svg` | dibuat lokal (`scripts/header.py`) | poster utama |
 | `about.svg`, `work-*.svg` | dibuat lokal (`scripts/cards.py`) | panel About dan kartu Selected work |
 | `chess.svg` | dibuat lokal (`scripts/chess_contrib.py`) | papan kontribusi |
-| `footer-frame.svg` | dibuat lokal (`scripts/footer_frame.py`) | bezel videtron + GIF Jane Doe di footer |
+| `footer-frame.svg` | dibuat lokal (`scripts/footer_frame.py`) | bezel videtron + klip Jane Doe di footer |
 
-## GIF footer
+## Video footer
 
-GIF footer diunduh dari GIPHY lalu disimpan sebagai `assets/jane-railway.webp`
-dan di-embed sebagai base64 ke `assets/footer-frame.svg`, jadi bezel dan
-GIF-nya tidak terpisah dan README tidak bergantung pada hotlink.
+Klip footer diambil dari video YouTube resmi
+[Agent Combat Intel: Jane | Zenless Zone Zero](https://www.youtube.com/watch?v=K8GwFd3rSSU)
+(segmen 12,1–16,3 detik, 1080p60), lalu di-crop ke rasio layar 2.05:1 dan
+dikompres menjadi WebP animasi 1200×585 24 fps. Hasilnya disimpan sebagai
+`assets/jane-videtron.webp` dan di-embed sebagai base64 ke
+`assets/footer-frame.svg`, jadi bezel dan klipnya tidak terpisah dan README
+tidak bergantung pada hotlink.
 
-- [Jane Doe · Zenless Zone Zero](https://giphy.com/gifs/zzz-jane-doe-zenlesszonezero-z1cQsP01hYb4DrK9Rz) — GIPHY
+```bash
+ffmpeg -ss 12.1 -t 4.2 -i source.webm -an \
+  -vf "crop=1640:800:140:140,scale=1200:585:flags=lanczos,fps=24" \
+  -c:v libwebp_anim -loop 0 -q:v 62 -compression_level 6 -preset picture \
+  assets/jane-videtron.webp
+```
 
 Semua gambar sudah dikompres ke WebP lalu disimpan **lokal** di repo supaya
 README tidak bergantung pada hotlink pihak ketiga.

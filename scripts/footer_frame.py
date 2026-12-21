@@ -2,12 +2,12 @@
 """
 Build the README footer device frame:  assets/footer-frame.svg
 
-A ZZZ-style rugged screen bezel with the Railway Transportation GIF playing
-inside the panel.  The GIF is embedded as a base64 data URI, exactly like
+A ZZZ-style rugged screen bezel with the Agent Combat Intel: Jane clip playing
+inside the panel.  The clip is embedded as a base64 data URI, exactly like
 header.py does with the hero artwork, so the README stays self-contained: no
 hotlink, no Camo breakage, and the frame can never drift away from the clip.
 
-Re-run after swapping the GIF:
+Re-run after swapping the clip:
 
     python3 footer_frame.py
 """
@@ -20,7 +20,7 @@ import pathlib
 HERE = pathlib.Path(__file__).resolve().parent
 ASSETS = HERE.parent / "assets"
 
-GIF = ASSETS / "jane-railway.webp"
+GIF = ASSETS / "jane-videtron.webp"
 OUT = ASSETS / "footer-frame.svg"
 
 # --- palette (shared with header.svg / chess.svg / cards.py) ----------------
@@ -46,7 +46,7 @@ W, H = 1080, 664
 BODY = (8, 8, 1064, 648)  # x, y, w, h
 BODY_R = 28
 
-# the GIF keeps its 480x234 aspect ratio (2.0513), doubled for crispness
+# the clip keeps its 2.05:1 aspect ratio (720p-equivalent), displayed scaled to fit
 SCREEN = (60, 86, 960, 468)
 SCREEN_R = 12
 
@@ -190,9 +190,9 @@ def build() -> str:
         f'viewBox="0 0 {W} {H}" width="{W}" height="{H}" '
         f'role="img" aria-labelledby="t d">'
     )
-    a('<title id="t">Jane Doe — Railway Transportation</title>')
+    a('<title id="t">Jane Doe — Agent Combat Intel</title>')
     a(
-        '<desc id="d">The Railway Transportation clip playing inside a rugged '
+        '<desc id="d">A high-definition Jane Doe clip playing inside a rugged '
         'agent terminal bezel.</desc>'
     )
 
@@ -321,8 +321,7 @@ def build() -> str:
     a("<g clip-path=\"url(#screen)\">")
     a(
         f'<image x="{sx}" y="{sy}" width="{sw}" height="{sh}" '
-        f'preserveAspectRatio="xMidYMid slice" xlink:href="{data_uri(GIF)}" '
-        f'href="{data_uri(GIF)}"/>'
+        f'preserveAspectRatio="xMidYMid slice" href="{data_uri(GIF)}"/>'
     )
     a(f'<rect x="{sx}" y="{sy}" width="{sw}" height="{sh}" fill="url(#vig)"/>')
     a(f'<rect x="{sx}" y="{sy}" width="{sw}" height="{sh}" fill="url(#sheen)"/>')

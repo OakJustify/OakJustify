@@ -67,10 +67,10 @@
 <div align="center">
   <br>
   <a href="https://giphy.com/gifs/zzz-jane-doe-zenlesszonezero-z1cQsP01hYb4DrK9Rz">
-    <img src="./assets/footer-frame.svg?v=5" alt="Jane Doe — Railway Transportation, playing inside an agent terminal bezel" width="100%">
+    <img src="./assets/footer-frame.svg?v=6" alt="Jane Doe — Agent Combat Intel clip playing inside an agent terminal bezel" width="100%">
   </a>
   <br>
-  <sub><a href="https://giphy.com/gifs/zzz-jane-doe-zenlesszonezero-z1cQsP01hYb4DrK9Rz">via GIPHY</a></sub>
+  <sub><a href="https://www.youtube.com/watch?v=K8GwFd3rSSU">Agent Combat Intel: Jane — Zenless Zone Zero</a></sub>
   <br><br>
   <img src="./assets/jane-icon.webp?v=2" alt="" width="40">
   <br>
