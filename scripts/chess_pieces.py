@@ -38,9 +38,7 @@ import pathlib
 import re
 import tempfile
 
-# NB: `from typing import ...` does not work in this directory -- scripts/typing.py
-# shadows the standard library module for anything run from here. collections.abc
-# is not shadowed, so that is the one to use.
+# Use collections.abc (not typing) for shared callables.
 from collections.abc import Callable
 
 import cairo

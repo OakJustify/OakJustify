@@ -3,18 +3,15 @@
   README profile — OakJustify
   Tema: Jane Doe · Zenless Zone Zero
 
-  Sengaja dibuat ringkas: poster, intro, fokus, proyek, chess.
+  Sengaja dibuat ringkas: poster, intro, proyek, chess.
     assets/header.svg       -> poster utama (scripts/header.py)
     assets/chess.svg        -> papan kontribusi (scripts/chess_contrib.py)
     assets/jane-icon.webp   -> ikon footer
-
-  Aset lain (typing.svg, footer-frame.svg, profile-3d-contrib/, metrics)
-  tetap ada di repo dan diperbarui workflow, tapi tidak di-embed di sini.
   ============================================================
 -->
 
 <p align="center">
-  <img src="./assets/header.svg?v=3" alt="OakJustify — Computer Science, Low-Level, GameDev" width="100%">
+  <img src="./assets/header.svg?v=4" alt="OakJustify — Jane Doe themed profile banner" width="100%">
 </p>
 
 ## About
@@ -23,14 +20,6 @@ Learning computer science in public — mostly through **low-level C++**,
 **game development from scratch**, and the occasional web experiment. I often
 draft with AI (vibe coding), then review and rebuild the code myself, because
 understanding it is the point.
-
-**Toolbox:** C++ · C# · Python · JavaScript · GDScript · Godot · Git
-
-## Focus
-
-- **Computer Science** — algorithms, data structures, systems
-- **Low-level C++** — learning in public
-- **GameDev** — building from scratch, with computer graphics as the next stop
 
 ## Selected work
 
