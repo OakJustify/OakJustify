@@ -27,7 +27,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/about.svg?v=1" alt="About OakJustify: learning computer science in public through low-level C++ and building games from scratch" width="100%">
+  <img src="./assets/about.svg?v=2" alt="About OakJustify: a reflection on magic, programming, and Witch Hat Atelier" width="100%">
 </p>
 
 <p align="center">

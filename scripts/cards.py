@@ -81,12 +81,80 @@ def frame(w: int, h: int, radius: int) -> list[str]:
 
 
 def about_svg() -> str:
-    w, h = 1200, 176
+    w, h = 1200, 470
     icon = data_uri(ASSETS / "jane-icon.webp")
+    x = 132
+
+    def em(text: str, color: str = GOLD, bold: bool = False, italic: bool = False) -> str:
+        style = f'fill="{color}"'
+        if bold:
+            style += ' font-weight="700"'
+        if italic:
+            style += ' font-style="italic"'
+        return f"<tspan {style}>{escape(text)}</tspan>"
+
+    paragraphs: list[tuple[int, int, list[str]]] = [
+        (
+            23,
+            31,
+            [
+                f"Have you ever wondered what {em('magic', bold=True)} truly is?",
+            ],
+        ),
+        (
+            17,
+            25,
+            [
+                f"In the worlds of fantasy, magic is often portrayed as an "
+                f"{em('extraordinary force', bold=True)}—an art capable of",
+                "bending reality, breathing life into the impossible, and turning the "
+                "wildest of dreams into something tangible.",
+            ],
+        ),
+        (
+            17,
+            25,
+            [
+                "But perhaps, in our world, magic has never been as far away as we might imagine.",
+            ],
+        ),
+        (
+            17,
+            25,
+            [
+                f"To me, {em('programming', bold=True)} is one of its closest incarnations. "
+                f"It may lack enchanted spells, mystical symbols,",
+                f"and supernatural forces, yet it possesses something just as remarkable: "
+                f"the ability to transform",
+                "abstract thoughts into tangible creations through nothing but "
+                f"{em('logic, knowledge, and imagination', bold=True)}.",
+            ],
+        ),
+        (
+            17,
+            25,
+            [
+                f"Much like the world of {em('Witch Hat Atelier', color=PINK, italic=True)}, "
+                f"where magic is not a divine gift reserved for a chosen few",
+                "but an intricate craft that anyone can learn, programming follows a similar philosophy.",
+            ],
+        ),
+        (
+            17,
+            25,
+            [
+                f"For perhaps, magic was never about possessing extraordinary powers. "
+                f"It was always about learning how to turn",
+                f"what exists only in our {em('imagination', bold=True)} into "
+                f"{em('something real', bold=True)}.",
+            ],
+        ),
+    ]
+
     s = [
         f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
         f'width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" '
-        'aria-label="About OakJustify: learning computer science in public, low-level C++, game development from scratch">',
+        'aria-label="About OakJustify: a reflection on magic, programming, and Witch Hat Atelier">',
         defs(w, h, 18),
         *frame(w, h, 18),
         f'<rect x="24" y="24" width="4" height="{h - 48}" rx="2" fill="url(#accent)"/>',
@@ -95,25 +163,29 @@ def about_svg() -> str:
         f'<image x="4" y="4" width="56" height="56" preserveAspectRatio="xMidYMid meet" '
         f'xlink:href="{icon}" href="{icon}"/>'
         "</g>",
-        f'<text x="132" y="48" font-family="{MONO}" font-size="12" letter-spacing="3" '
+        f'<text x="{x}" y="48" font-family="{MONO}" font-size="12" letter-spacing="3" '
         f'fill="{PINK}">AGENT FILE  //  ABOUT</text>',
-        f'<text x="132" y="80" font-family="{BODY}" font-size="16" fill="{INK}">'
-        f'Learning computer science in public — mostly through '
-        f'<tspan fill="{GOLD}" font-weight="700">low-level C++</tspan> and '
-        f'<tspan fill="{GOLD}" font-weight="700">building games from scratch</tspan>.'
-        "</text>",
-        f'<text x="132" y="106" font-family="{BODY}" font-size="16" fill="{INK}">'
-        "I often draft with AI (vibe coding), then review and rebuild the code myself,"
-        "</text>",
-        f'<text x="132" y="132" font-family="{BODY}" font-size="16" fill="{INK}">'
-        "because understanding it is the point."
-        "</text>",
-        f'<path d="M{w - 34} {22} h12 v12" fill="none" stroke="{PINK}" '
-        'stroke-width="2" opacity="0.75"/>',
-        f'<path d="M34 {h - 22} h-12 v-12" fill="none" stroke="{PINK}" '
-        'stroke-width="2" opacity="0.75"/>',
-        "</svg>",
     ]
+
+    y = 124
+    for size, line_height, lines in paragraphs:
+        for line in lines:
+            s.append(
+                f'<text x="{x}" y="{y}" font-family="{BODY}" font-size="{size}" '
+                f'fill="{INK}">{line}</text>'
+            )
+            y += line_height
+        y += 8
+
+    s.extend(
+        [
+            f'<path d="M{w - 34} {22} h12 v12" fill="none" stroke="{PINK}" '
+            'stroke-width="2" opacity="0.75"/>',
+            f'<path d="M34 {h - 22} h-12 v-12" fill="none" stroke="{PINK}" '
+            'stroke-width="2" opacity="0.75"/>',
+            "</svg>",
+        ]
+    )
     return "\n".join(s)
 
 
