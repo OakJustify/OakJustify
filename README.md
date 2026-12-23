@@ -27,7 +27,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/about.svg?v=2" alt="About OakJustify: a reflection on magic, programming, and Witch Hat Atelier" width="100%">
+  <img src="./assets/about.svg?v=4" alt="About OakJustify: a reflection on magic, programming, and Witch Hat Atelier" width="100%">
 </p>
 
 <p align="center">
